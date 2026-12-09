@@ -1,6 +1,6 @@
-## Executando os testes
+## Running the tests
 
-1. Digite os seguintes comandos no terminal, dentro da pasta do projeto
+1. Run the following commands in a terminal from the project directory:
 ```
 npm install -g appium
 ```
@@ -13,26 +13,26 @@ appium driver install uiautomator2
 ```
 appium driver install xcuitest
 ```
-2. Navegue até a pasta "apps/api" e inicialize a API
+2. Navigate to the `apps/api` directory and start the API:
 ```
 npm start dev
 ```
-3. Atualize o IP dentro do arquivo "base.resource" se necessário
-4. Inicialize o servidor Appium
+3. Update the IP address in `base.resource` if necessary.
+4. Start the Appium server:
 ```
 npx appium
 ```
-5. Executes os testes **
+5. Run the tests:
 ```
 /android.sh
 ```
-ou
+or
 ```
 /ios.sh
 ```
-6. Para visualizar o relatório de testes, vá até a pasta logs utilizando o explorador de arquivos e abra o arquivo report.html
+6. To view the test report, open the `logs` folder in your file browser and open `report.html`.
 
-** Caso apareça o problema SSL: CERTIFICATE_VERIFY_FAILED ao tentar se conectar com o mongoDB, tente os seguintes comandos (para MacOS):
+**Note:** If you encounter the `SSL: CERTIFICATE_VERIFY_FAILED` error when connecting to MongoDB, try the following commands (for macOS):
 ```
 sudo mkdir -p /etc/ssl/certs
 sudo ln -s /usr/local/etc/openssl@1.1/cert.pem /etc/ssl/certs/ca-certificates.crt
